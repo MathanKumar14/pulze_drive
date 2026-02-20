@@ -1,0 +1,35 @@
+# Build directory
+build/
+
+# TensorRT cache
+*.trt
+trt_cache/
+
+# ONNX Runtime
+onnxruntime/
+
+# Video files
+*.mp4
+*.avi
+*.mkv
+
+# CSV outputs
+*.csv
+
+# Rerun recordings
+*.rrd
+
+# Compiled objects
+*.o
+*.a
+*.so
+
+# Temp files
+*.conf.tmp
+/tmp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
